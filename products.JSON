@@ -1,0 +1,31 @@
+{
+   "Mevalar" :  {
+                      "Olma"  : "15000",
+                      "Banan" : "20000",
+                      "Gilos" : "20000",
+                      "Anor"  : "18000",
+                      "Nok"   : "35000"
+                },
+
+   "Shrinliklar" : {
+                      "Tort"     : "20000",
+                      "Pirog"    : "20000",
+                      "Pechenye" : "10000",
+                      "Biscuit"  : "30000",
+                      "Napaleon" : "25000"
+                   },
+   "Ichimlik"  : {
+                     "Cola"     : "15000",
+                     "Fanta"    : "15000",
+                     "Sprite"   : "15000",
+                     "Adrenalin": "17000",
+                     "Maxito"   : "15000"
+                 },
+   "Ovqat" :   {
+                      "Palov"        : "20000",
+                      "Manti"        : "20000",
+                      "Sho'la"       : "10000",
+                      "Sho'rva"      : "20000",
+                      "Tuxum barak"  : "30000"
+               }
+}
